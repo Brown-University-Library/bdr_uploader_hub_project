@@ -24,3 +24,6 @@ prod = [
 
 [tool.uv]
 exclude-newer = "2 days"
+constraint-dependencies = [
+  "anyio>=4.16"
+]
